@@ -10,6 +10,14 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    title: 'Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education',
+    authors: ['Wenhan Lyu', 'Tingting (Rachel) Chung', 'Yixuan Zhang'],
+    venue: 'EAAI-27 (AAAI-27)',
+    year: 2026,
+    pdf: 'https://arxiv.org/pdf/2612.22620',
+    featured: false,
+  },
+  {
     title: 'TheBotCompany: Self-Organizing Multi-Agent Systems for Continuous Software Development',
     authors: ['Wenhan Lyu', 'Yue Xiao', 'Yixuan Zhang', 'Yifan Sun'],
     venue: 'ASE 2026',

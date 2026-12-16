@@ -20,6 +20,20 @@ const lnk = (href: string, text: ReactNode) => (
 
 export const newsItems: NewsItem[] = [
   {
+    id: '9',
+    date: '2026-11',
+    content: (
+      <>
+        Our paper{' '}
+        {lnk(
+          'https://arxiv.org/abs/2612.22620',
+          'Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education',
+        )}{' '}
+        has been accepted by <b>EAAI-27 (AAAI-27)</b>.
+      </>
+    ),
+  },
+  {
     id: '8',
     date: '2026-06',
     content: (
