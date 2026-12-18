@@ -20,6 +20,15 @@ const lnk = (href: string, text: ReactNode) => (
 
 export const newsItems: NewsItem[] = [
   {
+    id: '10',
+    date: '2026-12',
+    content: (
+      <>
+        One paper has been accepted by <b>CHI 2027</b>. See you in Pittsburgh!
+      </>
+    ),
+  },
+  {
     id: '9',
     date: '2026-11',
     content: (
